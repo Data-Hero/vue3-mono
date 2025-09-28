@@ -1,0 +1,33 @@
+{
+  "name": "@vue3-mono/vue-hello",
+  "license": "MIT",
+  "author": "Data-Hero",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Hello world component.",
+  "keywords": [],
+  "files": [
+    "dist"
+  ],
+  "main": "dist/vue-hello.mjs",
+  "module": "dist/vue-hello.mjs",
+  "types": "dist/component.d.ts",
+  "scripts": {
+    "dev": "vite --port 4500",
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "clean": "rimraf ./dist"
+  },
+  "dependencies": {
+    "vue": "^3.2.47"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.0.6",
+    "vite-dts": "^1.0.4",
+    "vite-plugin-dts": "^4.5.4",
+    "vue-tsc": "^3.0.5"
+  }
+}

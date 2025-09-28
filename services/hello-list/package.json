@@ -1,0 +1,25 @@
+{
+  "name": "@vue3-mono/hello-list",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "Data-Hero",
+  "type": "module",
+  "private": true,
+  "main": "./src/app.js",
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "clean": "rimraf ./dist"
+  },
+  "dependencies": {
+    "@types/cors": "^2.8.13",
+    "@types/express": "^5.0.3",
+    "@vue3-mono/interfaces": "workspace:^",
+    "class-validator": "^0.14.0",
+    "cors": "^2.8.5",
+    "debug": "~4.4.1",
+    "express": "~5.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "@vue3-mono/vue-app",
+  "license": "MIT",
+  "author": "Data-Hero",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 4000",
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "clean": "rimraf ./dist",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.2.45"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue3-mono/interfaces": "workspace:^",
+    "@vue3-mono/vue-hello": "workspace:^",
+    "typescript": "^5.9.2",
+    "vite": "^7.0.6",
+    "vue-tsc": "^3.0.5"
+  }
+}
